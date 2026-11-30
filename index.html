@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>繡線裡的語言：巴勒斯坦 Tatreez 幾何符號學與地域脈絡</title>
+  <title>巴勒斯坦 Tatreez 幾何符號學與地域脈絡</title>
   <style>
     :root {
-      --bg-coffee: #1d140f;
-      --bg-elevated: #291c15;
-      --card-bg: #34241b;
+      --bg-coffee: #1b120d;
+      --bg-elevated: #281b14;
+      --card-bg: #33231a;
       --card-border: #5a3e2e;
       --text-main: #f5ece3;
-      --text-muted: #d5c1ae;
-      --accent-amber: #d99b52;
+      --text-muted: #d6c2ae;
+      --accent-amber: #dc9e54;
       --accent-crimson: #b84a39;
       --accent-sage: #7c9885;
-      --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.35);
+      --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.38);
     }
 
     * {
@@ -26,12 +26,12 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      background: radial-gradient(circle at top right, #2e1f17 0%, var(--bg-coffee) 60%, #140d09 100%);
+      background: radial-gradient(circle at top right, #2f1f16 0%, var(--bg-coffee) 62%, #130c08 100%);
       color: var(--text-main);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      line-height: 1.65;
+      line-height: 1.68;
     }
 
     .topbar {
@@ -40,7 +40,7 @@
       justify-content: space-between;
       gap: 12px;
       padding: 14px 24px;
-      background: rgba(24, 16, 12, 0.88);
+      background: rgba(22, 15, 11, 0.9);
       border-bottom: 1px solid var(--card-border);
       position: sticky;
       top: 0;
@@ -50,7 +50,7 @@
 
     .brand {
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: var(--accent-amber);
       letter-spacing: 0.03em;
     }
@@ -60,7 +60,7 @@
       align-items: center;
       gap: 12px;
       flex: 1;
-      max-width: 420px;
+      max-width: 440px;
     }
 
     .progress-track {
@@ -73,7 +73,7 @@
 
     .progress-fill {
       height: 100%;
-      width: 14.28%;
+      width: 10%;
       background: linear-gradient(90deg, var(--accent-crimson), var(--accent-amber));
       transition: width 0.28s ease;
     }
@@ -96,7 +96,7 @@
     .slide {
       display: none;
       width: 100%;
-      max-width: 1060px;
+      max-width: 1080px;
       background: linear-gradient(160deg, var(--card-bg) 0%, var(--bg-elevated) 100%);
       border: 1px solid var(--card-border);
       border-radius: 20px;
@@ -125,29 +125,29 @@
       font-size: 0.8rem;
       font-weight: 600;
       color: var(--accent-amber);
-      background: rgba(217, 155, 82, 0.14);
-      border: 1px solid rgba(217, 155, 82, 0.35);
+      background: rgba(220, 158, 84, 0.14);
+      border: 1px solid rgba(220, 158, 84, 0.35);
       padding: 4px 12px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
 
     h1 {
-      font-size: clamp(1.7rem, 3.2vw, 2.5rem);
-      line-height: 1.28;
-      margin-bottom: 12px;
-      color: #fff6ed;
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.26;
+      margin-bottom: 14px;
+      color: #fff7ee;
     }
 
     h2 {
-      font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+      font-size: clamp(1.35rem, 2.35vw, 1.88rem);
       line-height: 1.32;
       margin-bottom: 18px;
-      color: #fff3e6;
+      color: #fff4e8;
     }
 
     .subtitle {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       color: var(--text-muted);
       margin-bottom: 24px;
     }
@@ -156,32 +156,32 @@
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 20px;
-      margin-top: 12px;
+      margin-top: 10px;
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
       gap: 16px;
-      margin-top: 12px;
+      margin-top: 10px;
     }
 
     .info-card {
-      background: rgba(24, 16, 12, 0.58);
-      border: 1px solid rgba(217, 155, 82, 0.24);
+      background: rgba(23, 15, 11, 0.62);
+      border: 1px solid rgba(220, 158, 84, 0.24);
       border-radius: 14px;
       padding: 18px 20px;
     }
 
     .info-card h3 {
-      font-size: 1.05rem;
+      font-size: 1.06rem;
       color: var(--accent-amber);
       margin-bottom: 8px;
     }
 
     .info-card p,
     .info-card li {
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: var(--text-main);
     }
 
@@ -194,18 +194,18 @@
     }
 
     .media-box {
-      background: rgba(18, 12, 9, 0.72);
-      border: 1px solid rgba(217, 155, 82, 0.22);
+      background: rgba(18, 12, 9, 0.75);
+      border: 1px solid rgba(220, 158, 84, 0.22);
       border-radius: 14px;
       padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 9px;
     }
 
     .media-box img {
       width: 100%;
-      height: 220px;
+      height: 230px;
       object-fit: cover;
       border-radius: 10px;
       background: #241812;
@@ -218,7 +218,7 @@
     }
 
     .caption {
-      font-size: 0.85rem;
+      font-size: 0.87rem;
       color: var(--text-muted);
     }
 
@@ -226,33 +226,10 @@
       margin-top: 18px;
       padding: 14px 18px;
       border-left: 4px solid var(--accent-amber);
-      background: rgba(217, 155, 82, 0.1);
+      background: rgba(220, 158, 84, 0.1);
       border-radius: 0 12px 12px 0;
-      color: #faefe3;
+      color: #fbf0e4;
       font-size: 0.95rem;
-    }
-
-    .flow-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin: 14px 0 18px;
-    }
-
-    .flow-step {
-      background: rgba(24, 16, 12, 0.75);
-      border: 1px solid var(--accent-amber);
-      color: #fff5ea;
-      padding: 10px 14px;
-      border-radius: 12px;
-      font-size: 0.92rem;
-      font-weight: 600;
-    }
-
-    .flow-arrow {
-      color: var(--accent-amber);
-      font-weight: 700;
     }
 
     .controls {
@@ -260,7 +237,7 @@
       align-items: center;
       justify-content: space-between;
       padding: 14px 24px 22px;
-      max-width: 1060px;
+      max-width: 1080px;
       width: 100%;
       margin: 0 auto;
       gap: 12px;
@@ -280,7 +257,7 @@
       border-radius: 10px;
       font-size: 0.95rem;
       font-weight: 600;
-      transition: background 0.2s ease, transform 0.15s ease;
+      transition: background 0.2s ease, border-color 0.2s ease;
     }
 
     button:hover:not(:disabled) {
@@ -324,168 +301,231 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">Tatreez LLM Wiki 教學簡報</div>
+    <div class="brand">巴勒斯坦 Tatreez 幾何符號學與地域脈絡</div>
     <div class="progress-wrap">
       <div class="progress-track">
         <div class="progress-fill" id="progressFill"></div>
       </div>
-      <div class="slide-counter" id="slideCounter">1 / 7</div>
+      <div class="slide-counter" id="slideCounter">1 / 10</div>
     </div>
   </header>
 
   <main class="deck-viewport">
     <!-- 第 1 頁：封面 -->
     <section class="slide active">
-      <span class="tag">LLM Wiki 教學簡報 · 入門導覽</span>
+      <span class="tag">00 · 專題總覽</span>
       <h1>繡線裡的語言：<br />巴勒斯坦 Tatreez 幾何符號學與地域脈絡</h1>
       <p class="subtitle">
-        從傳統刺繡如何承載地域與記憶，到我們如何用 LLM Wiki 整理 29 篇筆記與 25 張影像並生成教學簡報。
+        探討巴勒斯坦刺繡（Tatreez）的針法工藝、幾何母題、長袍結構、地域差異與歷史流變。
       </p>
       <div class="grid-3">
         <div class="info-card">
-          <h3>新手 30 秒看懂什麼</h3>
-          <p>Tatreez 是巴勒斯坦傳統刺繡（尤以十字繡與盤線繡為代表），圖樣與配色常與地區、服飾部位及歷史脈絡相連。</p>
+          <h3>工藝與針法</h3>
+          <p>聚焦農村十字繡（<em>Fallahi</em>）的數紗秩序與盤線繡（<em>Tahriri</em>）的線條造型，並檢視媒材與布底的關係。</p>
         </div>
         <div class="info-card">
-          <h3>知識庫規模</h3>
-          <p>以 <code>AGENTS.md</code> 為規範，整合 29 篇 Wiki 頁面（地區、圖樣、針法、服飾、歷史、文獻）與 25 張素材。</p>
+          <h3>幾何符號與服飾</h3>
+          <p>解析柏樹、星芒、植物與建築等母題，以及胸片（<em>Qabbeh</em>）、袖口、下襬與披巾在長袍（<em>Thob</em>）上的配置。</p>
         </div>
         <div class="info-card">
-          <h3>操作方式</h3>
-          <p>按下方「上一頁／下一頁」或鍵盤 <code>←</code> <code>→</code> 即可逐步瀏覽本份教學簡報。</p>
+          <h3>地域、歷史與傳承</h3>
+          <p>對照各區域視覺差異與非刺繡織物反例，追蹤 1948 年後的文化轉折與當代傳承脈絡。</p>
         </div>
       </div>
     </section>
 
-    <!-- 第 2 頁：什麼是 Tatreez 與 LLM Wiki 架構 -->
+    <!-- 第 2 頁：Tatreez 概述與服飾結構 -->
     <section class="slide">
-      <span class="tag">01 · 核心概念與知識庫結構</span>
-      <h2>什麼是 Tatreez？為什麼用 LLM Wiki 整理？</h2>
+      <span class="tag">01 · 核心概念與服飾部位</span>
+      <h2>Tatreez 如何在服飾與日常中成形？</h2>
       <div class="grid-2">
         <div class="info-card">
-          <h3>不只是「好看的花紋」</h3>
+          <h3>核心文化內涵</h3>
           <ul>
-            <li><strong>文化與地域線索</strong>：傳統長袍（<em>Thob</em>）的胸片（<em>Qabbeh</em>）、袖口與下襬圖樣，反映過往村落或區域的色彩與紋樣傳統。</li>
-            <li><strong>意義會隨脈絡流動</strong>：同一種紋樣在不同年代、地區或文獻中可能有不同側重，解讀時需保留脈絡而非只找單一標準答案。</li>
+            <li><strong>刺繡與生活交織</strong>：Tatreez 並非孤立的裝飾技法，而是伴隨婚姻、禮儀、家庭生活與社群記憶的工藝傳統。</li>
+            <li><strong>多重解讀與脈絡敏感</strong>：同一紋樣在不同村落、年代或文獻中可能承載相近或不同的象徵側重，需結合脈絡閱讀。</li>
           </ul>
         </div>
         <div class="info-card">
-          <h3>本專案的 Wiki 雙核心架構</h3>
+          <h3>長袍（Thob）上的關鍵位置</h3>
           <ul>
-            <li><strong>核心 A（地區 <code>regions/</code>）</strong>：整理拉馬拉、伯利恆、希伯侖、加薩、雅法、耶路撒冷、加利利、納布盧斯／圖勒凱爾姆與貝都因等 9 個地區頁。</li>
-            <li><strong>核心 B（圖樣 <code>motifs/</code>）</strong>：拆解柏樹紋、八角星、棕櫚樹、帕夏帳篷、護符邊框、葡萄藤與橡樹、鳥／鴨紋、項鍊／月／燈紋與門框鋸齒紋。</li>
+            <li><strong>胸片（Qabbeh）與領口</strong>：視覺焦點之一，常呈現密集或具辨識度的幾何與植物構圖。</li>
+            <li><strong>袖口、側縫與下襬</strong>：透過帶狀紋樣與重複圖案勾勒服裝輪廓與行進時的視覺節奏。</li>
           </ul>
         </div>
       </div>
       <div class="callout">
-        <strong>教學重點：</strong>先用結構化 Wiki 把分散的文獻與圖說整理好，再讓 AI 抽取重點做簡報，能讓不熟悉主題的讀者快速抓住「看什麼、怎麼看」。
+        觀察 Tatreez 時，除了看紋樣本身，也要留意它落在哪一個部位、與布料底色如何呼應，以及屬於哪個地方與時期。
       </div>
     </section>
 
-    <!-- 第 3 頁：核心針法與工藝 -->
+    <!-- 第 3 頁：針法一 —— 十字繡與數紗邏輯 -->
     <section class="slide">
-      <span class="tag">02 · 針法與工藝辨識</span>
-      <h2>兩大關鍵技法：農村十字繡與盤線繡</h2>
+      <span class="tag">02 · 針法解析（一）</span>
+      <h2>十字繡（Cross-Stitch）：經緯數紗與幾何階梯</h2>
       <div class="grid-2">
         <div class="media-box">
           <img src="assets/stitch-closeup-button-hsaj-02.jpg" alt="紅綠十字繡針法與鈕扣微距特寫" />
-          <div class="caption"><strong>農村十字繡（Fallahi Cross-Stitch）</strong>：依循織布經緯數紗下針，形成整齊的階梯斜邊與幾何方格秩序。</div>
+          <div class="caption">紅綠交錯的十字繡針腳與鈕扣細節，展現小單位重複堆疊的清晰紋理。</div>
         </div>
-        <div class="media-box">
-          <img src="assets/tahriri-couching-closeup-darzah-02.jpg" alt="綠線手工盤線繡操作特寫" />
-          <div class="caption"><strong>盤線繡（Tahriri / Couching）</strong>：將較粗的線或金屬線貼鋪布面，再用細線釘縫固定，適合勾勒曲線與立體細節。</div>
+        <div class="info-card">
+          <h3>結構與視覺特徵</h3>
+          <ul>
+            <li><strong>依賴織布經緯數紗</strong>：繡者沿著底布經紗與緯紗計算針距，使每一枚十字針腳大小一致、排列整齊。</li>
+            <li><strong>斜線與鋸齒形成幾何</strong>：對角線與階梯狀邊緣讓圓弧或斜向輪廓轉化為俐落的幾何折線。</li>
+            <li><strong>色彩對比與節奏</strong>：深紅、墨黑、靛藍、酒紅與綠等色線在深色或本色布面上形成強烈對比。</li>
+          </ul>
         </div>
-      </div>
-      <div class="callout">
-        <strong>新手辨識小技巧：</strong>看到方格階梯狀、一格一格交錯的幾何感，多與十字繡數紗邏輯有關；看到連續弧線、螺旋或較飽滿的線條輪廓，則常與盤線繡或複合技法相關。
       </div>
     </section>
 
-    <!-- 第 4 頁：幾何圖樣與網格圖譜 -->
+    <!-- 第 4 頁：針法二 —— 盤線繡（Tahriri）與其他技法 -->
     <section class="slide">
-      <span class="tag">03 · 幾何符號與網格結構</span>
-      <h2>圖樣怎麼看？從「網格圖譜」到「邊框秩序」</h2>
+      <span class="tag">02 · 針法解析（二）</span>
+      <h2>盤線繡（Tahriri / Couching）與技法分工</h2>
+      <div class="grid-2">
+        <div class="media-box">
+          <img src="assets/tahriri-couching-closeup-darzah-02.jpg" alt="綠線手工盤線繡操作特寫" />
+          <div class="caption">盤線繡將主線貼覆於布面並以細線固定，能勾勒流暢弧線與細膩轉折。</div>
+        </div>
+        <div class="info-card">
+          <h3>與十字繡的差異</h3>
+          <ul>
+            <li><strong>貼鋪與釘縫原理</strong>：盤線繡（<em>Tahriri</em>）先將較粗的絲線、棉線或金屬線沿設計線條鋪放，再以短針跨線固定。</li>
+            <li><strong>曲線與細節表現力</strong>：不受單純方格步進限制，適合表現卷草、花蔓、邊框線條與較細緻的輪廓收邊。</li>
+            <li><strong>技法互補</strong>：不同地區或服飾部位會依需求選用十字繡、盤線繡或其他針法，展現工匠對材料與造型的掌握。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 5 頁：幾何圖樣與網格圖譜 -->
+    <section class="slide">
+      <span class="tag">03 · 幾何母題與圖譜（一）</span>
+      <h2>柏樹紋（Sarou）與八角星、邊框秩序</h2>
       <div class="grid-2">
         <div class="media-box">
           <img src="assets/motif-chart-cypress-sarou-hsaj-11.jpg" class="chart-img" alt="柏樹紋 Sarou 十字繡網格圖譜" />
-          <div class="caption"><strong>柏樹紋（Sarou）網格圖譜</strong>：以垂直軸對稱展開的階梯三角形結構，是 Tatreez 中極具代表性的植物幾何母題。</div>
+          <div class="caption">柏樹紋（<em>Sarou</em>）網格圖譜，清楚呈現垂直對稱與逐層展開的階梯輪廓。</div>
         </div>
         <div class="media-box">
           <img src="assets/octagon-border-darzah-06.jpg" alt="大紅色幾何八邊形星花連續邊框" />
-          <div class="caption"><strong>八邊形與星花邊框</strong>：透過重複排列與對稱軸延伸，在布邊形成穩定的節奏感；部分幾何紋樣也與護符／避邪傳統相連。</div>
+          <div class="caption">八邊形與星形幾何連續邊框，透過重複排列形成穩定的邊緣帶狀結構。</div>
         </div>
       </div>
       <div class="callout">
-        <strong>為什麼網格很重要？</strong>刺繡網格把自然意象（樹、花、鳥、建築）轉譯為可重複計算與傳抄的幾何單位，也是工匠與學習者讀懂圖樣的關鍵。
+        網格圖譜把自然與象徵意象拆解為可計算的方格單位，既方便學習與傳抄，也讓圖樣在重複排列中產生規律的視覺韻律。
       </div>
     </section>
 
-    <!-- 第 5 頁：地域差異與反例 -->
+    <!-- 第 6 頁：多元母題 —— 植物、星辰、器物與護符意涵 -->
     <section class="slide">
-      <span class="tag">04 · 地域視覺方言與反例</span>
-      <h2>不同地方的 Tatreez 一定都長一樣嗎？不一定！</h2>
+      <span class="tag">03 · 幾何母題與圖譜（二）</span>
+      <h2>從植物、星辰到護符邊框的符號世界</h2>
       <div class="grid-3">
         <div class="info-card">
-          <h3>拉馬拉與伯利恆</h3>
-          <p>拉馬拉常見細緻十字繡與白色長袍／背面下襬特色；伯利恆則以盤線繡（<em>Tahriri</em>）與較華麗的禮服風格著稱。</p>
+          <h3>植物與自然意象</h3>
+          <p>除柏樹紋（<em>Sarou</em>）外，常見棕櫚樹、葡萄藤、橡樹與花葉等母題，常以對稱或枝葉延伸的方式轉化為幾何圖案。</p>
+        </div>
+        <div class="info-card">
+          <h3>星形、天體與器物</h3>
+          <p>八角星、帕夏帳篷（<em>Qasr / Pasha's Tent</em>）、鳥／鴨紋、項鍊、月相、燈形與門框鋸齒紋等，皆是重要的母題類別。</p>
+        </div>
+        <div class="info-card">
+          <h3>護符與邊框功能</h3>
+          <p>部分幾何紋樣與邊框常與祈福、辟邪或守護意涵相連，出現在領口、袖口與下襬等交界處。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 7 頁：地域脈絡（一）—— 中部、南部與沿海／北部 -->
+    <section class="slide">
+      <span class="tag">04 · 地域差異（一）</span>
+      <h2>不同地區的刺繡風格如何分化？</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>拉馬拉、伯利恆與耶路撒冷</h3>
+          <ul>
+            <li><strong>拉馬拉（Ramallah）</strong>：以細緻十字繡與鮮明幾何結構聞名，並有白色長袍與背面下襬等具辨識度的傳統表現。</li>
+            <li><strong>伯利恆（Bethlehem）</strong>：盤線繡（<em>Tahriri</em>）與華麗禮服風格突出，展現與純粹農村十字繡不同的視覺語彙。</li>
+            <li><strong>耶路撒冷與雅法</strong>：受城鄉交流與商貿往來影響，紋樣與材質呈現多層次交會。</li>
+          </ul>
         </div>
         <div class="info-card">
           <h3>希伯侖、加薩與加利利</h3>
-          <p>希伯侖與加薩的幾何構圖與色彩層次鮮明；北部加利利則展現不同的配色與刺繡／織作搭配。</p>
-        </div>
-        <div class="info-card">
-          <h3>重要反例：納布盧斯與圖勒凱爾姆</h3>
-          <p>傳統服飾未必處處都有繁複刺繡——這兩地傳統女袍常以彩色縱向織紋條紋為主，刺繡反而較少，提醒我們不要過度套用刻板印象。</p>
+          <ul>
+            <li><strong>希伯侖（Hebron）與加薩（Gaza）</strong>：幾何構圖飽滿、色彩層次鮮明，各自發展出鮮明的區域辨識度。</li>
+            <li><strong>加利利（Galilee）</strong>：北部傳統在配色、構圖比例與刺繡配置上具備獨特的地域面貌。</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 第 6 頁：歷史轉折與當代傳承 -->
+    <!-- 第 8 頁：地域脈絡（二）—— 重要反例與貝都因傳統 -->
     <section class="slide">
-      <span class="tag">05 · 歷史脈絡與當代傳承</span>
-      <h2>從村落日常到集體記憶與當代實作</h2>
+      <span class="tag">04 · 地域差異（二）</span>
+      <h2>重要對照：並非所有傳統服飾都以密集刺繡為主</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>納布盧斯與圖勒凱爾姆的反例啟示</h3>
+          <ul>
+            <li>在討論巴勒斯坦傳統服飾時，不能預設「每個地方都有繁複刺繡」。</li>
+            <li><strong>納布盧斯（Nablus）與圖勒凱爾姆（Tulkarm）</strong>的傳統女袍常以彩色縱向織紋條紋為主，刺繡相對較少，是理解地域差異時的重要反例。</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <h3>貝都因（Bedouin）傳統</h3>
+          <ul>
+            <li>貝都因社群的服飾與織繡傳統與游牧及半定居生活脈絡緊密相連，在布料、色彩與紋樣分布上各有特色。</li>
+            <li>釐清這些差異，有助於避免把單一地區的風格誤當成全體的唯一標準。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 9 頁：歷史轉折與當代傳承 -->
+    <section class="slide">
+      <span class="tag">05 · 歷史脈絡與當代實踐</span>
+      <h2>從歷史存檔、1948 年後變遷到當代傳承</h2>
       <div class="grid-2">
         <div class="media-box">
           <img src="assets/mother-child-tatreez-1930s-hsaj-07.jpg" alt="1930 年代穿刺繡服飾的巴勒斯坦母子歷史照片" />
-          <div class="caption"><strong>歷史存檔與 1948 年後轉折</strong>：經歷流離與社會變遷後，Tatreez 從地方生活工藝進一步承載跨地域的集體記憶與文化認同。</div>
+          <div class="caption">1930 年代歷史影像提供早期服飾與穿戴脈絡的線索；1948 年後流離使 Tatreez 成為跨地域連結與記憶保存的重要載體。</div>
         </div>
         <div class="media-box">
           <img src="assets/embroidery-workshop-darzah-08.jpg" alt="當代刺繡跨世代教學工作坊" />
-          <div class="caption"><strong>2021 年 UNESCO 非遺與當代傳承</strong>：透過合作社、工作坊與當代設計延續技藝，同時需留意區辨歷史原件與當代再創作。</div>
+          <div class="caption">2021 年列入 UNESCO 人類非物質文化遺產名錄後，合作社、工坊與跨世代教學持續推動當代實作與轉譯。</div>
         </div>
       </div>
     </section>
 
-    <!-- 第 7 頁：LLM Wiki 工作流與 AI 分工 -->
+    <!-- 第 10 頁：閱讀與判讀要點總結 -->
     <section class="slide">
-      <span class="tag">06 · Loop / Graph 設計與 AI 協作</span>
-      <h2>這份簡報是怎麼從 LLM Wiki 產生的？</h2>
-      <div class="flow-row">
-        <div class="flow-step">1. 取得素材（raw / assets）</div>
-        <span class="flow-arrow">→</span>
-        <div class="flow-step">2. 整理 Wiki 與 index.md</div>
-        <span class="flow-arrow">→</span>
-        <div class="flow-step">3. 檢查（LINT：缺漏／路徑）</div>
-        <span class="flow-arrow">→</span>
-        <div class="flow-step">4. AI 生成教學簡報</div>
-        <span class="flow-arrow">→</span>
-        <div class="flow-step">5. 檢視與修正迴圈</div>
-      </div>
+      <span class="tag">06 · 綜合總結</span>
+      <h2>看懂 Tatreez 的四個關鍵視角</h2>
       <div class="grid-2">
         <div class="info-card">
-          <h3>哪些步驟會重複與檢查？</h3>
-          <p>當資料匯入或檢查（<code>LINT</code>）發現缺圖、連結錯誤或文獻不符時，會回到建檔與檢查步驟重跑；簡報產出後若講解不夠白話或版面需調整，也會回到重點整理與生成步驟。</p>
+          <h3>1. 先看技法與材質</h3>
+          <p>分辨是十字繡的數紗方格、盤線繡的貼鋪線條，還是織紋本身帶來的條紋與結構。</p>
         </div>
         <div class="info-card">
-          <h3>AI 在這裡做什麼、不做什麼？</h3>
-          <p>AI 負責協助整理知識架構、雙語翻譯／註解與產出 HTML 簡報互動框架，但不以 AI 憑空捏造傳統刺繡原件或假造文獻紀錄。</p>
+          <h3>2. 再看母題與位置</h3>
+          <p>留意柏樹、星芒、植物、建築或邊框紋樣出現在胸片、袖口、下襬或披巾的哪個位置。</p>
+        </div>
+        <div class="info-card">
+          <h3>3. 放回地域與時期脈絡</h3>
+          <p>對照不同地區的傳統與反例，不把單一區域風格無限放大，也留意歷史時期的演變。</p>
+        </div>
+        <div class="info-card">
+          <h3>4. 區分歷史原件與當代創作</h3>
+          <p>在欣賞當代工作坊、設計或數位轉譯作品時，清楚辨識其所依據的歷史脈絡與當代詮釋。</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="controls">
-    <div class="hint">提示：可使用鍵盤左右方向鍵（← / →）或按鈕切換投影片</div>
+    <div class="hint">可使用鍵盤左右方向鍵（← / →）或按鈕切換投影片</div>
     <div class="btn-group">
       <button id="prevBtn" type="button">← 上一頁</button>
       <button id="nextBtn" class="primary" type="button">下一頁 →</button>
